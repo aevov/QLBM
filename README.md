@@ -136,6 +136,14 @@ A descriptor is a naming act, and naming acts are settled by dating, not by asse
 throughout is a condition set rather than a trademark claim: a system either satisfies D-1 to D-4 and SEC-1 to
 SEC-4 or it is not an LBM in sense I, whatever it is called.
 
+Two dates bound this descriptor. One is the repository's creation event, read from the GitHub API and printed in
+§8. The other is the earliest third-party-verifiable statement of the architecture's intent: six items at
+[medium.com/@wpwakanda](https://medium.com/@wpwakanda) dated 8 and 10 October 2024, describing the web as a
+computational mesh and verifiable computation by zero-knowledge proof, SNARK, secure multi-party computation and
+threshold cryptography. [delineations/05](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/05-october-2024-public-intent-record.md)
+carries the counted read and its bound: those six items contain no occurrence of `Large Brain`, `LBM`,
+`Kuramoto`, `resonance`, `lattice` or `quantum`, so they date the mesh idea and not the descriptor.
+
 ## 8. Reproducing the reads
 
 ```bash
