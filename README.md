@@ -110,7 +110,9 @@ evidence for each is in [paper 02](papers/02-the-collisions.md).
 
 This repository sits at the end of a dated line rather than at the start of a new one. The three figures below
 are the estate's published lineage, progress and continuum records; the table names each repository in the
-substrate line, the date GitHub holds for it, and what it carries. [Paper 04](papers/04-lineage-and-progress.md)
+substrate line and the two Hub Spaces that carry the governance sentences and the substrate-class record, with the
+date the naming authority holds for each and what it carries.
+[Paper 04](papers/04-lineage-and-progress.md)
 gives the full inventory with paths.
 
 ![Lineage](figures/fig-lineage.png)
@@ -128,6 +130,7 @@ gives the full inventory with paths.
 | [`aevov/physics-of-intelligence`](https://github.com/aevov/physics-of-intelligence) | 2026-12-10T21:16:01Z | The condition set D-1 to D-4 and SEC-1 to SEC-4, the continuum paper, and the per-party dossiers. |
 | [`wpwakanda/laws-of-sentience`](https://huggingface.co/spaces/wpwakanda/laws-of-sentience) | 2026-12-12T18:14:59Z | A Hub Space rather than a repository: the six governance sentences those positions carry, each quoted from one of three PDFs pinned by SHA-256, with the differences between those copies listed rather than reconciled and resonance defined in the etymological sense the copy carrying the definition supplies. |
 | [`aevov/universal-brain-model`](https://github.com/aevov/universal-brain-model) | 2026-12-11T19:27:07Z | The grading of Meta's name, the Dcode comparison and the NeuralBench delineation. |
+| [`wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model) | 2026-12-12T19:13:52Z | A Hub Space rather than a repository: the substrate class these repositories' names collide over, the seven rungs of the wave scale read from the estate's ladder manifest, the EEG-derived systems placed on a rung instead of treated as a modality, and the cognition and psychological-wellbeing conditions the estate attaches to that class. |
 | this repository | 2026-12-11 | The descriptor, the collisions, and the lineage record. |
 
 ## 7. Prior-art and licensing position
