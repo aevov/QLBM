@@ -65,6 +65,14 @@ Read the right column with §6 of the framework's own gate: the estate publishes
 endpoint, so every row is `declared` and none is `met`. The descriptor states which conditions a system has to
 satisfy to earn the `Q-`. It does not claim they are satisfied.
 
+The relation between the `Q-`, the isomorphism clause and the three senses of *isomorphic* is stated as two reader
+cards on [`wpwakanda/isomorphic-computing`](https://huggingface.co/spaces/wpwakanda/isomorphic-computing), read
+against these files on 12 December 2026. The cards record that isomorphic computing is the class this descriptor is
+defined over rather than a feature it adds, and that the D-1 row above is the substrate-map sense, the SEC-2 row is
+the topological fixed-point sense, and the SEC-4 row is the execution-site sense. The same Space carries the test a
+reader can run against this descriptor: the four artefacts it has to produce, and the two configurations that
+satisfy one condition and not the other.
+
 ## 4. The pipeline this descriptor sits on
 
 The three stages below are the estate's physics continuum: quantum, resonance, sentience. Each stage names a
