@@ -131,6 +131,7 @@ gives the full inventory with paths.
 | [`wpwakanda/laws-of-sentience`](https://huggingface.co/spaces/wpwakanda/laws-of-sentience) | 2026-12-12T18:14:59Z | A Hub Space rather than a repository: the six governance sentences those positions carry, each quoted from one of three PDFs pinned by SHA-256, with the differences between those copies listed rather than reconciled and resonance defined in the etymological sense the copy carrying the definition supplies. |
 | [`aevov/universal-brain-model`](https://github.com/aevov/universal-brain-model) | 2026-12-11T19:27:07Z | The grading of Meta's name, the Dcode comparison and the NeuralBench delineation. |
 | [`wpwakanda/large-brain-model`](https://huggingface.co/spaces/wpwakanda/large-brain-model) | 2026-12-12T19:13:52Z | A Hub Space rather than a repository: the substrate class these repositories' names collide over, the seven rungs of the wave scale read from the estate's ladder manifest, the EEG-derived systems placed on a rung instead of treated as a modality, and the cognition and psychological-wellbeing conditions the estate attaches to that class. |
+| [`aevov/opensi`](https://github.com/aevov/opensi) | 2026-12-14T06:16:08Z | A platform designation rather than a condition set: the record naming the substrate class these descriptors claim, carried as pages at [`wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi), and the holder and label inventory for that name. §10 states the relation and its bounds. |
 | this repository | 2026-12-11 | The descriptor, the collisions, and the lineage record. |
 
 ## 7. Prior-art and licensing position
@@ -171,6 +172,21 @@ curl -s "https://api.github.com/search/code?q=QLBM+user:aevov"   # requires a to
 # The lineage dates, straight from GitHub.
 for r in Afolabi-LBM-170B-Lattice physics-of-intelligence universal-brain-model QLBM; do
   curl -s "https://api.github.com/repos/aevov/$r" | grep -o '"created_at": "[^"]*"' | sed "s|^|$r |"; done
+
+# The platform designation §10 pins, read at the commit rather than at the branch.
+curl -s -o /dev/null -w 'DESIGNATION.md blob %{http_code}\n' -L \
+  https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md
+OS=https://raw.githubusercontent.com/aevov/opensi/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md
+curl -s "$OS" | wc -c      # 3901
+curl -s "$OS" | sha256sum  # 8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421
+for p in index.html conditions.html; do
+  printf "%s " "$p"
+  curl -s -o /dev/null -w '%{http_code}\n' -L "https://wpwakanda-opensi.static.hf.space/$p"; done
+curl -s -o /dev/null -w 'hub page suffix %{http_code}\n' -L \
+  https://huggingface.co/spaces/wpwakanda/opensi/conditions.html  # 404
+TH=https://raw.githubusercontent.com/aevov/thermics/4b1de42b0f25e265120229e603f317a8c26749d5/CONDITIONS.md
+curl -s "$TH" | wc -c      # 33232
+curl -s "$TH" | sha256sum  # ba9b2f199aa7ac6a99da774489ab844aaae98ff256b4306ccb2d171e851ccff7
 ```
 
 ## 9. Contents
@@ -188,3 +204,48 @@ first; the conditions are what every row here is graded against. The condition t
 gets asked about — phase-lock — is delineated in
 [paper 08 of physics-of-intelligence](https://github.com/aevov/physics-of-intelligence/blob/main/delineations/08-the-three-senses-of-phase-lock.md).
 [LICENSE](LICENSE) is CC BY 4.0 for the text.
+
+## 10. The platform designation this descriptor sits on
+
+The class this descriptor qualifies carries a platform designation of its own, published as a separate record at
+[`aevov/opensi`](https://github.com/aevov/opensi) and rendered as a Space at
+[`wpwakanda/opensi`](https://huggingface.co/spaces/wpwakanda/opensi). Its
+[`DESIGNATION.md`](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/DESIGNATION.md)
+is read here at commit `ec442ce2111a04d607ee997af6a224718d6d098e`: 3,901 bytes, SHA-256
+`8c131ce544d0ce36a6770ad023556a11e17b3d652fba2472f3130a9f7d55f421`, the same count and digest the raw route served
+on 2026-12-14, with the commands in §8. The Space answers HTTP 200 at its project root
+`https://huggingface.co/spaces/wpwakanda/opensi` and its pages are read at
+[`index.html`](https://wpwakanda-opensi.static.hf.space/index.html) and
+[`conditions.html`](https://wpwakanda-opensi.static.hf.space/conditions.html), both HTTP 200: a page suffix added
+to the Hub route answers 404, so the pages are cited on the static host. The second of those two pages prints the
+eight conditions of the class with the status [`aevov/thermics`](https://github.com/aevov/thermics) states for
+each at the pin it carries, including the rows that record states it has not graded. The beat grid on those pages
+is an original rhythm and colour arrangement of the record's own status column. No lyric, melody, recording,
+artist's name or likeness appears there, and nothing there implies that any performer or rights holder is involved
+with this estate.
+
+The relation is a naming relation and it runs one way. Open SI names the substrate class; the conditions that
+decide membership in it are the ones the thermics record states, read at commit
+`4b1de42b0f25e265120229e603f317a8c26749d5` in
+[`CONDITIONS.md`](https://github.com/aevov/thermics/blob/4b1de42b0f25e265120229e603f317a8c26749d5/CONDITIONS.md):
+33,232 bytes, SHA-256 `ba9b2f199aa7ac6a99da774489ab844aaae98ff256b4306ccb2d171e851ccff7`, the four definitional
+conditions C-1 to C-4 and the four relational conditions SEC-1 to SEC-4. Three layers are therefore named in three
+places, and this repository holds only the third: the thermics record states the conditions,
+[`aevov/opensi`](https://github.com/aevov/opensi) names the substrate class, and the `Q-LBM` descriptor here states
+which of those conditions are quantum. The
+grades in the §3 table are this estate's reads of its own published material; the designation sets none of them,
+adds no condition to that set, and claims no rank above them.
+
+The designation publishes a definition carrying a status on every row rather than an enforceable exclusion over
+the words "SI" or "Open SI", so general, commercial and political use of those words by others is not contested
+here, which is the same position §7 takes for the descriptor's own letters. The estate holds none of the seven
+conventional labels for the name, being `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev` and `.app`, and the record's
+inventory reads all seven resolving to registrations this estate does not hold, so this section does not say the
+name is absent from the domain system. What
+[NAME-INVENTORY.md:78](https://github.com/aevov/opensi/blob/ec442ce2111a04d607ee997af6a224718d6d098e/NAME-INVENTORY.md#L78)
+states, read on 2026-12-14, is narrower: `.quantum` and `.q` carry no delegation in the root, so the absence of
+`opensi.quantum` from the domain system is a property of those top-level labels and not of the string `opensi`,
+and the ask for `opensi.q` at the resolve route returned no connection, so no answer was returned to grade. The
+route the estate uses for the name runs through the Quantum Name Service, specified in
+[`aevov/qns-specification`](https://github.com/aevov/qns-specification), which a conventional browser does not
+resolve without the estate's extension or native browser.
