@@ -242,7 +242,7 @@ here, which is the same position §7 takes for the descriptor's own letters. The
 conventional labels for the name, being `.com`, `.io`, `.ai`, `.net`, `.org`, `.dev` and `.app`, and the record's
 inventory reads all seven resolving to registrations this estate does not hold, so this section does not say the
 name is absent from the domain system. What
-[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/4b47e1c6c4079475ccdb957b641d8a8e539f7497/NAME-INVENTORY.md#L79)
+[NAME-INVENTORY.md:79](https://github.com/aevov/opensi/blob/7e5688ba47b78ae3377b77149ae0fc644cc77bde/NAME-INVENTORY.md#L79)
 states, read on 2026-12-14, is narrower: `.quantum` and `.q` carry no delegation in the root, so the absence of
 `opensi.quantum` from the domain system is a property of those top-level labels and not of the string `opensi`,
 and the ask for `opensi.q` at the resolve route returned no connection, so no answer was returned to grade. The
